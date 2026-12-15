@@ -1,5 +1,5 @@
 {
- "web_version": 5,
+ "web_version": 6,
  "min_native": 1,
  "web_files": [
   {
@@ -48,13 +48,13 @@
   },
   {
    "path": "www/webversion.txt",
-   "sha256": "f0b5c2c2211c8d67ed15e75e656c7862d086e9245420892a7de62cd9ec582a06"
+   "sha256": "06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7"
   }
  ],
  "apk": {
-  "code": 17,
-  "name": "1.6",
+  "code": 18,
+  "name": "1.7",
   "path": "StreamVault.apk",
-  "sha256": "f5c2cbe02a8c1acc4e5005f35dd6508b0f30eaf974b952a83c83d249fc740cb9"
+  "sha256": "28325121a6a204aaf5b93c0d530c50c344dbc4bba40a5a73b6b1581276117eaf"
  }
 }

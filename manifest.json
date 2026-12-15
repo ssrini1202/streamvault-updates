@@ -1,5 +1,5 @@
 {
- "web_version": 6,
+ "web_version": 7,
  "min_native": 1,
  "web_files": [
   {
@@ -48,7 +48,7 @@
   },
   {
    "path": "www/webversion.txt",
-   "sha256": "06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7"
+   "sha256": "10159baf262b43a92d95db59dae1f72c645127301661e0a3ce4e38b295a97c58"
   }
  ],
  "apk": {

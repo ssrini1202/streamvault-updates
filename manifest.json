@@ -1,5 +1,5 @@
 {
- "web_version": 3,
+ "web_version": 4,
  "min_native": 1,
  "web_files": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "path": "www/app.js",
-   "sha256": "13a1b72a01efe5e1ca850832e67970a2f786ed4f208bfa6b84b85840ab3b6779"
+   "sha256": "1d6bfbcd7c76569bffb502cf7c2e598a8e20205449b3fa451168f142ecfebb7a"
   },
   {
    "path": "www/db.js",
@@ -48,7 +48,7 @@
   },
   {
    "path": "www/webversion.txt",
-   "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+   "sha256": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d"
   }
  ],
  "apk": {

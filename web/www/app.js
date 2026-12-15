@@ -889,6 +889,7 @@ function renderSettings() {
       <div id="upapk"></div>
       <button class="btn sm" id="upc" style="margin-top:10px">Check for updates</button>
       <label class="check"><input type="checkbox" id="upa"> Check when StreamVault opens</label>
+      <div class="dim small" id="uphow" style="margin-top:6px">Screens and site reading update on their own. App updates wait here for your tap. Your library and videos stay.</div>
       <details style="margin-top:8px"><summary class="dim small" style="cursor:pointer">Update source</summary>
         <label class="f"><span>GitHub repository</span><input type="text" id="uprp" placeholder="owner/name" autocapitalize="off" spellcheck="false"></label>
         <button class="btn sm" id="ups" style="margin-top:8px">Save update source</button></details></div>

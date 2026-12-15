@@ -1,0 +1,2 @@
+// Read by the app and run in the site's page. Updatable without a reinstall.
+(function(){var W=innerWidth,H=innerHeight;var f=[].slice.call(document.querySelectorAll('iframe')).filter(function(x){var r=x.getBoundingClientRect();return r.width>=W*0.9&&r.height>=H*0.8&&/^https?:/.test(x.src);});if(f.length!==1)return '';var t=(document.body.innerText||'').trim().length;return t<400?f[0].src:'';})()

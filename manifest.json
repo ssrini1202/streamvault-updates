@@ -1,0 +1,60 @@
+{
+ "web_version": 3,
+ "min_native": 1,
+ "web_files": [
+  {
+   "path": "www/adhosts.txt",
+   "sha256": "71420c07e7860b745c4cfe9ae6e2a2e0911eb0fbf92e4c14bbc3baf8042c71a9"
+  },
+  {
+   "path": "www/app.css",
+   "sha256": "32e3f76380d98735fb09102a73b4cc373bba546c6faf72eb7b377bb9fbd67978"
+  },
+  {
+   "path": "www/app.js",
+   "sha256": "13a1b72a01efe5e1ca850832e67970a2f786ed4f208bfa6b84b85840ab3b6779"
+  },
+  {
+   "path": "www/db.js",
+   "sha256": "384b9b62b8d8c149df9042b8feaf5bcc66016bb2f03dc7d6ed1f8678c0d904aa"
+  },
+  {
+   "path": "www/icon.svg",
+   "sha256": "9b32d3eec4c4d16f70d96a2d3d93e9e6e41fbae0a2e6a5a443d95426eb638795"
+  },
+  {
+   "path": "www/index.html",
+   "sha256": "5831c9f7a96c9754db14ad976253d65b19f5dcd3b1cc1f5cc89277621b9a23d4"
+  },
+  {
+   "path": "www/mock.js",
+   "sha256": "b7f4001b69ad8dddb7038d89c4597255a217c4018e43f955151226d84be9a90e"
+  },
+  {
+   "path": "www/native/meta.js",
+   "sha256": "b980b51f84d33b1a84628342712a9f8b6ed697421cd03989638878664e276019"
+  },
+  {
+   "path": "www/native/player.js",
+   "sha256": "41269748364a8acb9e916f68b1e3b4897e3581336d16c576aad0e4e223cb6dc6"
+  },
+  {
+   "path": "www/native/unwrap.js",
+   "sha256": "6f8e09504f0692f4362310fc2fc1e5fe290e72d36df8cff5f15483934ab46dd9"
+  },
+  {
+   "path": "www/sv-page.js",
+   "sha256": "fc5b2863177186162d5be9d79fccd5b5ce676b1d02309a6bcb08004a53564641"
+  },
+  {
+   "path": "www/webversion.txt",
+   "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+  }
+ ],
+ "apk": {
+  "code": 16,
+  "name": "1.5",
+  "path": "StreamVault.apk",
+  "sha256": "a7d45b7867c5482373f1ee05c004f77763333776bb372bd640898b8e03f35086"
+ }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115">
+<title>StreamVault</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header id="top">
+  <button id="back" class="icon-btn" aria-label="Back" hidden>
+    <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <h1 id="heading">StreamVault</h1>
+</header>
+<main id="view" tabindex="-1"></main>
+<button id="fab" aria-label="Add a title">
+  <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+</button>
+<nav id="tabs">
+  <a href="#/library" data-tab="library"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Library</span></a>
+  <a href="#/browse" data-tab="browse"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>Browse</span></a>
+  <a href="#/downloads" data-tab="downloads"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg><span>Downloads</span><i id="dl-badge" hidden></i></a>
+  <a href="#/stats" data-tab="stats"><svg viewBox="0 0 24 24"><path d="M5 20V11m7 9V5m7 15v-6"/></svg><span>Stats</span></a>
+  <a href="#/settings" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3m0 13v3M2.5 12h3m13 0h3M5.3 5.3l2.1 2.1m9.2 9.2l2.1 2.1M5.3 18.7l2.1-2.1m9.2-9.2l2.1-2.1"/></svg><span>Settings</span></a>
+</nav>
+<div id="sheet-root"></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="/mock.js"></script>
+<script src="/db.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
